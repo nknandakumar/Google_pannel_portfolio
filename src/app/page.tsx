@@ -9,13 +9,13 @@ export default function Home() {
     <div className="bg-background min-h-screen">
       <main className="max-w-screen-xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
         <PageHeader />
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-x-12">
-          <div className="lg:col-span-8">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-x-12 mt-8">
+          <div className="lg:col-span-8 order-2 lg:order-1">
             <ProjectsSection />
             <WikiLink />
             <FAQ />
           </div>
-          <div className="lg:col-span-4 mt-8 lg:mt-0">
+          <div className="lg:col-span-4 order-1 lg:order-2">
             <AboutSection />
           </div>
         </div>
