@@ -10,14 +10,21 @@ import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import type { Project } from '@/lib/portfolio-data';
 import { ExternalLink, Github } from 'lucide-react';
+import Image from 'next/image';
 
 type ProjectCardProps = {
   project: Project;
+  imageUrl?: string;
 };
 
-export function ProjectCard({ project }: ProjectCardProps) {
+export function ProjectCard({ project, imageUrl }: ProjectCardProps) {
   return (
     <Card className="flex flex-col h-full overflow-hidden transition-all duration-300 hover:shadow-xl hover:-translate-y-1">
+      {imageUrl && (
+        <div className="relative h-40 w-full">
+            <Image src={imageUrl} alt={project.name} layout="fill" objectFit="cover" />
+        </div>
+      )}
       <CardHeader>
         <CardTitle className="font-headline text-xl">{project.name}</CardTitle>
         <CardDescription className="pt-2">{project.description}</CardDescription>

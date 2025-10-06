@@ -5,6 +5,60 @@
       "description": "Profile picture of Nanda Kumar M",
       "imageUrl": "https://images.unsplash.com/photo-1583195763986-0231686dcd43?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxtYW4lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NTk2NzcyNjV8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "man portrait"
+    },
+    {
+      "id": "gallery-1",
+      "description": "A professional headshot of Nanda",
+      "imageUrl": "https://images.unsplash.com/photo-1758600588319-fa4097ee5208?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8bWFuJTIwcG9ydHJhaXQlMjBwcm9mZXNzaW9uYWx8ZW58MHx8fHwxNzU5NzM3ODczfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "man portrait professional"
+    },
+    {
+      "id": "gallery-2",
+      "description": "Nanda working on a laptop",
+      "imageUrl": "https://images.unsplash.com/photo-1735815952441-224afdf53016?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxtYW4lMjBjb2RpbmclMjBsYXB0b3B8ZW58MHx8fHwxNzU5NzQ3NTMyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "man coding laptop"
+    },
+    {
+      "id": "gallery-3",
+      "description": "A candid shot of Nanda",
+      "imageUrl": "https://images.unsplash.com/photo-1616340806268-64dd6fd216db?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxtYW4lMjBjYW5kaWR8ZW58MHx8fHwxNzU5NzExMDkxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "man candid"
+    },
+    {
+      "id": "gallery-4",
+      "description": "A picture of Nanda giving a presentation",
+      "imageUrl": "https://images.unsplash.com/photo-1758507595623-811a2ea5cb7b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxtYW4lMjBwcmVzZW50YXRpb258ZW58MHx8fHwxNzU5NzQ3NTMyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "man presentation"
+    },
+    {
+      "id": "project-wheels-web",
+      "description": "Abstract image for Wheels Web project",
+      "imageUrl": "https://images.unsplash.com/photo-1650473395434-8674d953ef2f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxhYnN0cmFjdCUyMHRlY2h8ZW58MHx8fHwxNzU5NjUwNTg0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "abstract tech"
+    },
+    {
+      "id": "project-labset",
+      "description": "Abstract image for LabSet project",
+      "imageUrl": "https://images.unsplash.com/photo-1565106430482-8f6e74349ca1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxhYnN0cmFjdCUyMGNvZGV8ZW58MHx8fHwxNzU5NjkwOTE0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "abstract code"
+    },
+    {
+      "id": "project-creative-abacus",
+      "description": "Abstract image for Creative Abacus project",
+      "imageUrl": "https://images.unsplash.com/photo-1647790819611-c209ca330cde?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxhYnN0cmFjdCUyMGNyZWF0aXZlfGVufDB8fHx8MTc1OTc0NDAyN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "abstract creative"
+    },
+    {
+      "id": "project-happy-bright-kids",
+      "description": "Abstract image for Happy Bright Kids project",
+      "imageUrl": "https://images.unsplash.com/photo-1750768132647-4547329211ee?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxhYnN0cmFjdCUyMGtpZHN8ZW58MHx8fHwxNzU5NzQ3NTMyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "abstract kids"
+    },
+    {
+      "id": "project-js-projects",
+      "description": "Abstract image for JS projects collection",
+      "imageUrl": "https://images.unsplash.com/photo-1688909906484-738d78601884?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxhYnN0cmFjdCUyMGphdmFzY3JpcHR8ZW58MHx8fHwxNzU5NzQ3NTMyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "abstract javascript"
     }
   ]
 }
