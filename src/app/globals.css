@@ -64,16 +64,17 @@
     @apply border-border;
   }
   body {
-    @apply bg-background text-foreground;
+    @apply bg-[#1F1F1F] text-foreground;
   }
-  /* Hide scrollbar for Chrome, Safari and Opera */
-  body::-webkit-scrollbar {
+  /* Hide scrollbars globally (keep scroll functionality) */
+  *::-webkit-scrollbar {
+    width: 0px;
+    height: 0px;
     display: none;
   }
-  /* Hide scrollbar for IE, Edge and Firefox */
-  body {
+  * {
     -ms-overflow-style: none; /* IE and Edge */
-    scrollbar-width: none; /* Firefox */
+    scrollbar-width: none;    /* Firefox */
   }
   .no-scrollbar::-webkit-scrollbar {
     display: none;
