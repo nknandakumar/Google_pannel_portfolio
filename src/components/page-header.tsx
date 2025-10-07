@@ -1,16 +1,16 @@
 import { portfolioData } from '@/lib/portfolio-data';
 import { Button } from './ui/button';
 import { ImageGallery } from './image-gallery';
-
+import  Button1  from './Reusable/Button';
 export function PageHeader() {
   return (
-    <header className="mb-2 relative">
+    <header className="mb-2 relative border-b border-[#444746] p-8">
 
       <div className="flex flex-col  gap-8 items-start">
 
         <div className="flex items-center gap-16 ">
           <div className="flex-grow">
-            <h1 className="text-[28px]  font-semibold leading-[36px] tracking-tight text-foreground">
+            <h1 className="text-[28px]  font-semibold leading-[38px] tracking-tight text-[#E8E8E8]">
               {portfolioData.name}
             </h1>
             <p className="  text-[14px] leading-[18px]  text-muted-foreground">
@@ -20,11 +20,12 @@ export function PageHeader() {
           {/* Top-right nav (desktop only) */}
           <div className="hidden md:flex gap-2 ">
             {/* Active */}
-            <Button variant="ghost" className="rounded-full h-8 px-6 py-5 bg-transparent border border-white/30 text-foreground shadow-[inset_0_0_0_1px_rgba(255,255,255,0.08)]">Overview</Button>
+            <Button1 selected={true} value="Overview"/>
             {/* Inactive pills */}
-            <Button variant="ghost" className="rounded-full h-8 px-6 py-5 bg-secondary/80 hover:bg-secondary text-foreground">Movies</Button>
-            <Button variant="ghost" className="rounded-full h-8 px-6 py-5 bg-secondary/80 hover:bg-secondary text-foreground">Awards</Button>
-            <Button variant="ghost" className="rounded-full h-8 px-6 py-5 bg-secondary/80 hover:bg-secondary text-foreground">Books</Button>
+            <Button1 selected={false} value="Projects"/>
+            <Button1 selected={false} value="Skills"/>
+            <Button1 selected={false} value="Contact"/>
+            
           </div>
         </div>
         {/* The ImageGallery will be hidden on large screens due to classes in its component file */}
@@ -34,10 +35,10 @@ export function PageHeader() {
       </div>
       <div className=" md:hidden mt-6 flex flex-col md:flex-row gap-4 items-start">
         <div className="flex items-center gap-2 border-b border-border/50 pb-2 overflow-x-auto no-scrollbar snap-x snap-mandatory scroll-smooth">
-          <Button variant="ghost" className="rounded-full h-8 px-4 bg-transparent border border-white/30 text-foreground shadow-[inset_0_0_0_1px_rgba(255,255,255,0.08)] flex-shrink-0 snap-start">Overview</Button>
-          <Button variant="ghost" className="rounded-full h-8 px-4 bg-secondary/80 hover:bg-secondary text-foreground flex-shrink-0 snap-start">Movies</Button>
-          <Button variant="ghost" className="rounded-full h-8 px-4 bg-secondary/80 hover:bg-secondary text-foreground flex-shrink-0 snap-start">Awards</Button>
-          <Button variant="ghost" className="rounded-full h-8 px-4 bg-secondary/80 hover:bg-secondary text-foreground flex-shrink-0 snap-start">Books</Button>
+          <Button1 selected={true} value="Overview"/>
+          <Button1 selected={false} value="Projects"/>
+          <Button1 selected={false} value="Skills"/>
+          <Button1 selected={false} value="Contact"/>
         </div>
       </div>
       {/* The ImageGallery is shown here on small/medium screens */}

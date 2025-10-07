@@ -4,7 +4,7 @@
 
 @layer base {
   :root {
-    --background: 220 17% 12%;
+    --background: 0 0% 12%;
     --foreground: 0 0% 98%;
     --card: 220 13% 18%;
     --card-foreground: 0 0% 98%;
@@ -32,7 +32,7 @@
   }
 
   .dark {
-    --background: 220 17% 12%;
+    --background: 0 0% 12%;
     --foreground: 0 0% 98%;
     --card: 220 13% 18%;
     --card-foreground: 0 0% 98%;
@@ -64,7 +64,7 @@
     @apply border-border;
   }
   body {
-    @apply bg-[#1F1F1F] text-foreground;
+    @apply bg-background text-foreground;
   }
   /* Hide scrollbars globally (keep scroll functionality) */
   *::-webkit-scrollbar {
