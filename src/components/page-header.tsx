@@ -4,7 +4,7 @@ import { ImageGallery } from './image-gallery';
 import  Button1  from './Reusable/Button';
 export function PageHeader() {
   return (
-    <header className="mb-2 relative border-b border-[#444746] p-8">
+    <header className="mb-2 relative md:border-b border-[#444746] p-4">
 
       <div className="flex flex-col  gap-8 items-start">
 
@@ -33,8 +33,8 @@ export function PageHeader() {
           <ImageGallery />
         </div>
       </div>
-      <div className=" md:hidden mt-6 flex flex-col md:flex-row gap-4 items-start">
-        <div className="flex items-center gap-2 border-b border-border/50 pb-2 overflow-x-auto no-scrollbar snap-x snap-mandatory scroll-smooth">
+      <div className=" md:hidden mt-6 flex flex-col md:flex-row gap-1 items-start">
+        <div className="flex items-center gap-2  overflow-x-auto no-scrollbar snap-x snap-mandatory scroll-smooth">
           <Button1 selected={true} value="Overview"/>
           <Button1 selected={false} value="Projects"/>
           <Button1 selected={false} value="Skills"/>
@@ -42,7 +42,7 @@ export function PageHeader() {
         </div>
       </div>
       {/* The ImageGallery is shown here on small/medium screens */}
-      <div className="lg:hidden mt-6">
+      <div className="lg:hidden mt-2">
         <ImageGallery />
       </div>
     </header>

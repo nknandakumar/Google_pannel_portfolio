@@ -6,8 +6,8 @@ import { WikiLink } from '@/components/wiki-link';
 
 export default function Home() {
   return (
-    <div className="bg-background min-h-screen">
-      <main className="max-w-screen-xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+    <div className="bg-background min-h-screen overflow-x-hidden">
+      <main className="max-w-screen-xl mx-auto px-1 sm:px-6 lg:px-8 py-0">
         <PageHeader />
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-x-12 mt-8">
           <div className="lg:col-span-8 order-2 lg:order-1">
