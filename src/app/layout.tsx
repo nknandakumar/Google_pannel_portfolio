@@ -17,8 +17,8 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className="dark scroll-smooth">
-      <body className={cn(openSans.className, 'antialiased font-sans')}>
+    <html lang="en" className="dark scroll-smooth" suppressHydrationWarning>
+      <body className={cn(openSans.className, 'antialiased font-sans')} suppressHydrationWarning>
         {children}
         <Toaster />
       </body>
